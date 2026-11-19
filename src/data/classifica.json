@@ -1,13 +1,13 @@
 [
   {
     "squadra": "Inzago Calcio a 8",
-    "giocate": 4,
-    "vittorie": 4,
+    "giocate": 5,
+    "vittorie": 5,
     "pareggi": 0,
     "sconfitte": 0,
-    "golFatti": 20,
-    "golSubiti": 5,
-    "punti": 12
+    "golFatti": 25,
+    "golSubiti": 6,
+    "punti": 15
   },
   {
     "squadra": "Black Eagles",
@@ -21,22 +21,22 @@
   },
   {
     "squadra": "Galacticos BG",
-    "giocate": 3,
+    "giocate": 4,
     "vittorie": 3,
     "pareggi": 0,
-    "sconfitte": 0,
-    "golFatti": 12,
-    "golSubiti": 1,
+    "sconfitte": 1,
+    "golFatti": 13,
+    "golSubiti": 6,
     "punti": 9
   },
   {
     "squadra": "FC Real Franuzzi",
-    "giocate": 4,
+    "giocate": 5,
     "vittorie": 2,
     "pareggi": 1,
-    "sconfitte": 1,
-    "golFatti": 6,
-    "golSubiti": 5,
+    "sconfitte": 2,
+    "golFatti": 7,
+    "golSubiti": 8,
     "punti": 7
   },
   {
@@ -70,6 +70,16 @@
     "punti": 4
   },
   {
+    "squadra": "Leoni dell'Atlante",
+    "giocate": 4,
+    "vittorie": 1,
+    "pareggi": 1,
+    "sconfitte": 2,
+    "golFatti": 7,
+    "golSubiti": 11,
+    "punti": 4
+  },
+  {
     "squadra": "Onis Sportswear",
     "giocate": 3,
     "vittorie": 0,
@@ -77,16 +87,6 @@
     "sconfitte": 2,
     "golFatti": 5,
     "golSubiti": 11,
-    "punti": 1
-  },
-  {
-    "squadra": "Leoni dell'Atlante",
-    "giocate": 3,
-    "vittorie": 0,
-    "pareggi": 1,
-    "sconfitte": 2,
-    "golFatti": 4,
-    "golSubiti": 10,
     "punti": 1
   },
   {
