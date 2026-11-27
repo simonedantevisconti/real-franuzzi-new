@@ -1,112 +1,112 @@
 [
   {
     "squadra": "Inzago Calcio a 8",
-    "giocate": 5,
-    "vittorie": 5,
+    "giocate": 6,
+    "vittorie": 6,
     "pareggi": 0,
     "sconfitte": 0,
-    "golFatti": 25,
+    "golFatti": 29,
     "golSubiti": 6,
-    "punti": 15
-  },
-  {
-    "squadra": "Black Eagles",
-    "giocate": 4,
-    "vittorie": 3,
-    "pareggi": 1,
-    "sconfitte": 0,
-    "golFatti": 17,
-    "golSubiti": 5,
-    "punti": 10
+    "punti": 18
   },
   {
     "squadra": "Galacticos BG",
-    "giocate": 4,
-    "vittorie": 3,
+    "giocate": 5,
+    "vittorie": 4,
     "pareggi": 0,
     "sconfitte": 1,
-    "golFatti": 13,
-    "golSubiti": 6,
-    "punti": 9
+    "golFatti": 17,
+    "golSubiti": 8,
+    "punti": 12
   },
   {
     "squadra": "FC Real Franuzzi",
+    "giocate": 6,
+    "vittorie": 3,
+    "pareggi": 1,
+    "sconfitte": 2,
+    "golFatti": 12,
+    "golSubiti": 10,
+    "punti": 10
+  },
+  {
+    "squadra": "Black Eagles",
+    "giocate": 6,
+    "vittorie": 4,
+    "pareggi": 1,
+    "sconfitte": 1,
+    "golFatti": 24,
+    "golSubiti": 13,
+    "punti": 10
+  },
+  {
+    "squadra": "Fury SC Bergamo",
+    "giocate": 6,
+    "vittorie": 3,
+    "pareggi": 1,
+    "sconfitte": 2,
+    "golFatti": 14,
+    "golSubiti": 13,
+    "punti": 10
+  },
+  {
+    "squadra": "FC Tribulandia",
     "giocate": 5,
     "vittorie": 2,
     "pareggi": 1,
     "sconfitte": 2,
-    "golFatti": 7,
-    "golSubiti": 8,
+    "golFatti": 15,
+    "golSubiti": 10,
     "punti": 7
   },
   {
-    "squadra": "Fury SC Bergamo",
-    "giocate": 4,
+    "squadra": "Leoni dell'Atlante",
+    "giocate": 5,
     "vittorie": 2,
     "pareggi": 1,
-    "sconfitte": 1,
-    "golFatti": 8,
-    "golSubiti": 6,
+    "sconfitte": 2,
+    "golFatti": 13,
+    "golSubiti": 12,
     "punti": 7
   },
   {
     "squadra": "Colpo Alto",
-    "giocate": 4,
+    "giocate": 5,
     "vittorie": 2,
     "pareggi": 0,
-    "sconfitte": 2,
+    "sconfitte": 3,
     "golFatti": 6,
-    "golSubiti": 6,
+    "golSubiti": 10,
     "punti": 6
   },
   {
-    "squadra": "FC Tribulandia",
-    "giocate": 4,
+    "squadra": "Trezzano Angels",
+    "giocate": 5,
     "vittorie": 1,
-    "pareggi": 1,
-    "sconfitte": 2,
-    "golFatti": 11,
-    "golSubiti": 10,
-    "punti": 4
-  },
-  {
-    "squadra": "Leoni dell'Atlante",
-    "giocate": 4,
-    "vittorie": 1,
-    "pareggi": 1,
-    "sconfitte": 2,
-    "golFatti": 7,
-    "golSubiti": 11,
-    "punti": 4
+    "pareggi": 0,
+    "sconfitte": 4,
+    "golFatti": 15,
+    "golSubiti": 15,
+    "punti": 3
   },
   {
     "squadra": "Onis Sportswear",
-    "giocate": 3,
+    "giocate": 5,
     "vittorie": 0,
     "pareggi": 1,
-    "sconfitte": 2,
-    "golFatti": 5,
-    "golSubiti": 11,
+    "sconfitte": 4,
+    "golFatti": 7,
+    "golSubiti": 20,
     "punti": 1
   },
   {
-    "squadra": "Trezzano Angels",
-    "giocate": 3,
-    "vittorie": 0,
-    "pareggi": 0,
-    "sconfitte": 3,
-    "golFatti": 5,
-    "golSubiti": 10,
-    "punti": 0
-  },
-  {
     "squadra": "Briganti FC",
-    "giocate": 4,
+    "giocate": 6,
     "vittorie": 0,
     "pareggi": 0,
-    "sconfitte": 4,
-    "golFatti": 1,
-    "golSubiti": 26,
+    "sconfitte": 6,
+    "golFatti": 3,
+    "golSubiti": 38,
     "punti": 0
   }
 ]

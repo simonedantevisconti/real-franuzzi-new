@@ -74,8 +74,8 @@
     "trasferta": "Onis Sportswear",
     "luogo": "Cassinone",
     "indirizzo": "Via Colombaia, 24068 Cassinone BG",
-    "golCasa": null,
-    "golTrasferta": null
+    "golCasa": 5,
+    "golTrasferta": 2
   },
   {
     "giornata": 7,
