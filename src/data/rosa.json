@@ -117,6 +117,15 @@
     "immagine-2": "karim-bouinbi-2.webp"
   },
   {
+    "nome": "Marco",
+    "cognome": "Iannarelli",
+    "ruolo": "Centrocampista",
+    "numero": 20,
+    "descrizione": "",
+    "immagine-1": "marco-iannarelli-1.webp",
+    "immagine-2": "marco-iannarelli-2.webp"
+  },
+  {
     "nome": "Giacomo",
     "cognome": "Lamanuzzi",
     "ruolo": "Attaccante",
