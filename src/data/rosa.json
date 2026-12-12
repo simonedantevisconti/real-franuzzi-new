@@ -153,6 +153,15 @@
     "immagine-2": "zeno-crippa-2.webp"
   },
   {
+    "nome": "Gianluca",
+    "cognome": "Molteni",
+    "ruolo": "Attaccante",
+    "numero": 88,
+    "descrizione": "",
+    "immagine-1": "gianluca-molteni-1.webp",
+    "immagine-2": "gianluca-molteni-2.webp"
+  },
+  {
     "nome": "Francesco",
     "cognome": "Lamanuzzi",
     "ruolo": "Allenatore",
