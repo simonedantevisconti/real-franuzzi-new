@@ -162,6 +162,15 @@
     "immagine-2": "gianluca-molteni-2.webp"
   },
   {
+    "nome": "Davide",
+    "cognome": "Napoli",
+    "ruolo": "Attaccante",
+    "numero": 9,
+    "descrizione": "",
+    "immagine-1": "",
+    "immagine-2": ""
+  },
+  {
     "nome": "Francesco",
     "cognome": "Lamanuzzi",
     "ruolo": "Allenatore",
