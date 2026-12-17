@@ -1,102 +1,112 @@
 [
   {
-    "squadra": "FC Tribulandia",
-    "giocate": 9,
-    "vittorie": 8,
-    "pareggi": 1,
-    "sconfitte": 0,
-    "golFatti": 45,
-    "golSubiti": 10,
-    "punti": 25
-  },
-  {
-    "squadra": "Raptors",
-    "giocate": 9,
+    "squadra": "Inzago Calcio a 8",
+    "giocate": 8,
     "vittorie": 8,
     "pareggi": 0,
-    "sconfitte": 1,
-    "golFatti": 29,
-    "golSubiti": 15,
+    "sconfitte": 0,
+    "golFatti": 46,
+    "golSubiti": 11,
     "punti": 24
   },
   {
-    "squadra": "Black Eagles",
-    "giocate": 9,
-    "vittorie": 5,
-    "pareggi": 2,
-    "sconfitte": 2,
-    "golFatti": 30,
-    "golSubiti": 25,
-    "punti": 17
-  },
-  {
-    "squadra": "Jolly Roger",
-    "giocate": 9,
-    "vittorie": 5,
+    "squadra": "Galacticos BG",
+    "giocate": 7,
+    "vittorie": 6,
     "pareggi": 0,
-    "sconfitte": 4,
-    "golFatti": 28,
-    "golSubiti": 20,
-    "punti": 15
+    "sconfitte": 1,
+    "golFatti": 22,
+    "golSubiti": 9,
+    "punti": 18
   },
   {
-    "squadra": "Phoenix Futset",
-    "giocate": 9,
-    "vittorie": 3,
-    "pareggi": 2,
-    "sconfitte": 4,
-    "golFatti": 26,
-    "golSubiti": 30,
-    "punti": 11
-  },
-  {
-    "squadra": "Briolo FC",
-    "giocate": 9,
-    "vittorie": 3,
+    "squadra": "FC Tribulandia",
+    "giocate": 7,
+    "vittorie": 4,
     "pareggi": 1,
-    "sconfitte": 5,
-    "golFatti": 20,
-    "golSubiti": 30,
-    "punti": 10
+    "sconfitte": 2,
+    "golFatti": 21,
+    "golSubiti": 10,
+    "punti": 13
   },
   {
     "squadra": "Fury SC Bergamo",
-    "giocate": 9,
+    "giocate": 7,
+    "vittorie": 4,
+    "pareggi": 1,
+    "sconfitte": 2,
+    "golFatti": 17,
+    "golSubiti": 14,
+    "punti": 13
+  },
+  {
+    "squadra": "FC Real Franuzzi",
+    "giocate": 8,
+    "vittorie": 4,
+    "pareggi": 1,
+    "sconfitte": 3,
+    "golFatti": 20,
+    "golSubiti": 15,
+    "punti": 13
+  },
+  {
+    "squadra": "Leoni dell'Atlante",
+    "giocate": 8,
+    "vittorie": 4,
+    "pareggi": 1,
+    "sconfitte": 3,
+    "golFatti": 26,
+    "golSubiti": 22,
+    "punti": 13
+  },
+  {
+    "squadra": "Black Eagles",
+    "giocate": 8,
+    "vittorie": 4,
+    "pareggi": 1,
+    "sconfitte": 3,
+    "golFatti": 32,
+    "golSubiti": 24,
+    "punti": 10
+  },
+  {
+    "squadra": "Trezzano Angels",
+    "giocate": 7,
     "vittorie": 3,
     "pareggi": 0,
-    "sconfitte": 6,
-    "golFatti": 20,
-    "golSubiti": 25,
+    "sconfitte": 4,
+    "golFatti": 36,
+    "golSubiti": 19,
     "punti": 9
   },
   {
-    "squadra": "FC Blinders",
-    "giocate": 9,
-    "vittorie": 2,
-    "pareggi": 2,
-    "sconfitte": 5,
-    "golFatti": 19,
-    "golSubiti": 23,
-    "punti": 8
-  },
-  {
-    "squadra": "Co-Monte & Coca",
-    "giocate": 9,
+    "squadra": "Colpo Alto",
+    "giocate": 8,
     "vittorie": 2,
     "pareggi": 0,
-    "sconfitte": 7,
-    "golFatti": 24,
-    "golSubiti": 38,
+    "sconfitte": 6,
+    "golFatti": 9,
+    "golSubiti": 19,
     "punti": 6
   },
   {
-    "squadra": "Siuuu Later",
-    "giocate": 9,
-    "vittorie": 1,
-    "pareggi": 2,
+    "squadra": "Onis Sportswear",
+    "giocate": 7,
+    "vittorie": 0,
+    "pareggi": 1,
     "sconfitte": 6,
-    "golFatti": 14,
-    "golSubiti": 39,
-    "punti": 5
+    "golFatti": 13,
+    "golSubiti": 44,
+    "punti": 1
+  },
+  {
+    "squadra": "Briganti FC",
+    "giocate": 9,
+    "vittorie": 0,
+    "pareggi": 0,
+    "sconfitte": 9,
+    "golFatti": 6,
+    "golSubiti": 61,
+    "punti": 0
   }
 ]
